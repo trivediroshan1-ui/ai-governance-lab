@@ -7,6 +7,8 @@
   <img alt="AI Governance Lab. Do the controls hold when someone pushes on them? 13 rounds and 164 cases on made-up data, drawn as one mark per case: tall red marks are the three cases where my written guess was wrong." src="docs/img/banner-light.svg" width="100%">
 </picture>
 
+<a href="docs/models/ring.stl"><picture><source media="(prefers-reduced-motion: reduce)" srcset="docs/models/ring-still.webp"><img align="right" src="docs/models/ring.webp" width="160" alt="A white ball with a violet ring round it, turning. It stands for governance: can you prove it?"></picture></a>
+
 **Do AI governance controls actually hold, or do they only look right in a mapping sheet?**
 13 rounds, 164 cases on made-up data. For every case I wrote what I expected, hashed it and committed it before the code, ran it, then switched each control off to see whether a check noticed. Mistakes stay in the record.
 
